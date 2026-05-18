@@ -1,0 +1,10 @@
+
+From: ahmed@example.com
+To: manager@iti.com
+Subject: Task Finished
+
+Hi Manager,
+
+I have completed the Python lab.
+
+Best Regards,

@@ -1,0 +1,36 @@
+{
+    "office_name": "ITI",
+    "employees_num": 2,
+    "employees": [
+        {
+            "id": 1,
+            "name": "Ahmed",
+            "email": "ahmed@example.com",
+            "salary": 2010,
+            "distanceToWork": 20,
+            "money": 990,
+            "mood": "Happy",
+            "healthRate": "100",
+            "car": {
+                "name": "Fiat",
+                "fuelRate": 0,
+                "velocity": 0
+            }
+        },
+        {
+            "id": 2,
+            "name": "Sara",
+            "email": "sara@example.com",
+            "salary": 1500,
+            "distanceToWork": 50,
+            "money": 500,
+            "mood": "Tired",
+            "healthRate": 80,
+            "car": {
+                "name": "Kia",
+                "fuelRate": 100,
+                "velocity": 100
+            }
+        }
+    ]
+}
